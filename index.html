@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Info Pakistan — bilingual Urdu and English news and useful information.">
+  <meta name="theme-color" content="#0b3d2e">
+  <title>Info Pakistan | News & Information</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"><div class="wrap top-inner"><span data-en="Your source for news & useful information" data-ur="خبروں اور مفید معلومات کا قابلِ اعتماد ذریعہ">Your source for news & useful information</span><span id="today"></span></div></div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#" aria-label="Info Pakistan home"><span class="brand-mark">IP</span><span><strong>Info Pakistan</strong><small data-en="NEWS • KNOWLEDGE • PAKISTAN" data-ur="خبریں • معلومات • پاکستان">NEWS • KNOWLEDGE • PAKISTAN</small></span></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#latest" data-en="Latest" data-ur="تازہ ترین">Latest</a><a href="#categories" data-en="Categories" data-ur="موضوعات">Categories</a><a href="#about" data-en="About" data-ur="ہمارے بارے میں">About</a>
+      </nav>
+      <div class="header-actions"><button id="langBtn" class="lang-btn" type="button">اردو</button><button id="menuBtn" class="menu-btn" aria-label="Open menu">☰</button></div>
+    </div>
+    <nav id="mobileNav" class="mobile-nav"><a href="#latest">Latest / تازہ ترین</a><a href="#categories">Categories / موضوعات</a><a href="#about">About / ہمارے بارے میں</a></nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <span class="eyebrow" data-en="WELCOME TO INFO PAKISTAN" data-ur="انفو پاکستان میں خوش آمدید">WELCOME TO INFO PAKISTAN</span>
+        <h1 data-en="Stay informed.<br><em>Stay ahead.</em>" data-ur="باخبر رہیں،<br><em>باخبر آگے بڑھیں۔</em>">Stay informed.<br><em>Stay ahead.</em></h1>
+        <p data-en="News, explainers and useful information — in Urdu and English." data-ur="خبریں، آسان وضاحتیں اور مفید معلومات — اردو اور انگریزی میں۔">News, explainers and useful information — in Urdu and English.</p>
+        <a class="primary-btn" href="#latest" data-en="Explore latest stories →" data-ur="تازہ خبریں دیکھیں ←">Explore latest stories →</a>
+      </div>
+      <div class="hero-art" aria-label="Pakistan inspired illustration"><div class="art-sun"></div><div class="art-moon">☾</div><div class="art-star">✦</div><div class="art-minaret"></div><div class="art-dome"></div><div class="art-caption">پاکستان</div></div>
+    </section>
+
+    <section class="ticker"><div class="wrap ticker-inner"><strong data-en="INFO DESK" data-ur="انفو ڈیسک">INFO DESK</strong><span data-en="Independent information • Clear language • Useful context" data-ur="آزاد معلومات • آسان زبان • مفید پس منظر">Independent information • Clear language • Useful context</span></div></section>
+
+    <section id="latest" class="wrap section">
+      <div class="section-heading"><div><span class="eyebrow" data-en="READ & DISCOVER" data-ur="پڑھیں اور جانیں">READ & DISCOVER</span><h2 data-en="Latest stories" data-ur="تازہ ترین مضامین">Latest stories</h2></div>
+        <label class="search"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search stories..." aria-label="Search stories"></label>
+      </div>
+      <div id="categoryFilters" class="filters"></div>
+      <div id="storyGrid" class="story-grid"></div>
+      <p id="emptyState" class="empty" hidden>No stories found. Try another search.</p>
+    </section>
+
+    <section id="categories" class="category-band"><div class="wrap section">
+      <span class="eyebrow" data-en="BROWSE BY TOPIC" data-ur="موضوع کے لحاظ سے دیکھیں">BROWSE BY TOPIC</span><h2 data-en="Explore categories" data-ur="موضوعات دریافت کریں">Explore categories</h2>
+      <div class="category-grid">
+        <button data-category="Pakistan"><span>🇵🇰</span><b data-en="Pakistan" data-ur="پاکستان">Pakistan</b><small data-en="News & updates" data-ur="خبریں اور اپ ڈیٹس">News & updates</small></button>
+        <button data-category="World"><span>🌍</span><b data-en="World" data-ur="دنیا">World</b><small data-en="Around the globe" data-ur="دنیا بھر سے">Around the globe</small></button>
+        <button data-category="Technology"><span>💡</span><b data-en="Technology" data-ur="ٹیکنالوجی">Technology</b><small data-en="Digital life" data-ur="ڈیجیٹل دنیا">Digital life</small></button>
+        <button data-category="Education"><span>🎓</span><b data-en="Education" data-ur="تعلیم">Education</b><small data-en="Learning & careers" data-ur="تعلیم اور روزگار">Learning & careers</small></button>
+        <button data-category="Sports"><span>🏏</span><b data-en="Sports" data-ur="کھیل">Sports</b><small data-en="Games & athletes" data-ur="کھیل اور کھلاڑی">Games & athletes</small></button>
+      </div>
+    </div></section>
+
+    <section id="about" class="wrap about">
+      <div><span class="eyebrow" data-en="OUR PURPOSE" data-ur="ہمارا مقصد">OUR PURPOSE</span><h2 data-en="Information that makes sense." data-ur="ایسی معلومات جو سمجھ آئیں۔">Information that makes sense.</h2></div>
+      <p data-en="Info Pakistan is a bilingual information website. Our aim is to explain important topics clearly, link to reliable sources and help readers understand the context. We are starting small and building carefully." data-ur="انفو پاکستان اردو اور انگریزی میں معلومات فراہم کرنے والی ویب سائٹ ہے۔ ہمارا مقصد اہم موضوعات کو آسان انداز میں سمجھانا، معتبر ذرائع کے حوالے دینا اور قارئین کو مکمل پس منظر فراہم کرنا ہے۔ ہم چھوٹے پیمانے سے آغاز کر رہے ہیں۔">Info Pakistan is a bilingual information website. Our aim is to explain important topics clearly, link to reliable sources and help readers understand the context. We are starting small and building carefully.</p>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><a class="brand footer-brand" href="#"><span class="brand-mark">IP</span><span><strong>Info Pakistan</strong><small>NEWS • KNOWLEDGE • PAKISTAN</small></span></a><p data-en="© 2026 Info Pakistan. Built with care." data-ur="© 2026 انفو پاکستان۔ توجہ سے تیار کردہ۔">© 2026 Info Pakistan. Built with care.</p><a href="mailto:hello@example.com" data-en="Contact" data-ur="رابطہ">Contact</a></div><div class="wrap demo-note" data-en="Starter template: replace sample cards with verified, original articles before publishing." data-ur="ابتدائی نمونہ: شائع کرنے سے پہلے نمونہ کارڈز کی جگہ تصدیق شدہ اور اپنے تحریر کردہ مضامین شامل کریں۔">Starter template: replace sample cards with verified, original articles before publishing.</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
